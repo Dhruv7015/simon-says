@@ -1,0 +1,58 @@
+/* div {
+    background-color: pink;
+    height: 200px;
+    width: 400px;
+}
+
+ul {
+    background-color: blue;
+}
+
+li  {
+    background-color: blueyellow;
+} */
+
+body {
+    text-align: center;
+}
+
+.btn {
+    height: 200px;
+    width: 200px;
+    border-radius: 20%;
+    border: 10px solid black;
+    margin: 2rem;
+}
+
+.btn-container {
+    display: flex;
+    justify-content: center;
+}
+
+.yellow {
+    background-color: yellow;
+}
+
+.pink {
+    background-color: pink;
+}
+
+.purple {
+    background-color: purple;
+}
+
+.blue {
+    background-color: blue;
+}
+
+.flash {
+    background-color: wheat;
+}
+
+.userflash {
+    background-color: green;
+}
+
+.red {
+    background-color: red;
+}
